@@ -1,0 +1,57 @@
+*{
+    padding: 2px 1px;
+    margin: 2px 1px;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       background-image: url("img/milad-fakurian-0GwQPWhZ9GQ-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: yellow;
+   
+
+}
+.buton{
+  padding:  15px 40px;
+  margin: 20px 200px;
+  font-size: 18px;
+ border-bottom-color: yellow;
+
+}
+
+.renan{
+    text-align: center;
+    border: solid black 2px;
+    border-radius: 20px;
+}
+
+.infor{
+    padding: 20px  12px;
+    margin: 2px 5px;
+}
+
+.hobbies{
+ padding: 20px  12px;
+    margin: 2px 5px;
+}
+
+.quali{
+     padding: 20px  12px;
+    margin: 2px 5px;
+}
+ 
+.carac{
+     padding: 20px  12px;
+    margin: 2px 5px;
+}
+
+.frase{
+    padding: 20px 200px;
+    margin: 20px 20px;
+    border: solid yellow;
+    border-radius: 60px 15px;
+}
+
+
